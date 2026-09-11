@@ -6,9 +6,9 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "astro dev",
-    "dev:full": "astro build && npx pagefind --site dist --quiet && astro dev",
-    "build": "astro build && npx pagefind --site dist",
+    "dev": "node init && astro dev",
+    "dev:full": "node init && astro build && npx pagefind --site dist --quiet && astro dev",
+    "build": "node init && astro build && npx pagefind --site dist",
     "postbuild": "echo 'Build complete with Pagefind index'",
     "preview": "astro preview",
     "astro": "astro",
@@ -37,7 +37,7 @@
     "@tanstack/react-virtual": "^3.14.6",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
-    "astro": "^7.0.7",
+    "astro": "^7.3.2",
     "astro-icon": "^1.1.5",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
