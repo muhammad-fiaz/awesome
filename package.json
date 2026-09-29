@@ -6,9 +6,9 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "astro dev",
-    "dev:full": "astro build && npx pagefind --site dist --quiet && astro dev",
-    "build": "astro build && npx pagefind --site dist",
+    "dev": "node init && astro dev",
+    "dev:full": "node init && astro build && npx pagefind --site dist --quiet && astro dev",
+    "build": "node init && astro build && npx pagefind --site dist",
     "postbuild": "echo 'Build complete with Pagefind index'",
     "preview": "astro preview",
     "astro": "astro",
